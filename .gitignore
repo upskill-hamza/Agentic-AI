@@ -38,3 +38,7 @@ htmlcov/
 # OS files
 .DS_Store
 Thumbs.db
+
+# database files
+chatbot.db
+*.db
