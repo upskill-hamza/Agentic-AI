@@ -42,3 +42,5 @@ Thumbs.db
 # database files
 chatbot.db
 *.db
+*.db-shm
+*.db-wal
