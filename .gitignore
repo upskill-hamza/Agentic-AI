@@ -44,3 +44,5 @@ chatbot.db
 *.db
 *.db-shm
 *.db-wal
+
+CN.pdf
